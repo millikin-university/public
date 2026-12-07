@@ -1,40 +1,45 @@
 [
   {
-    "date": "2026-12-01",
+    "date": "2026-12-07",
     "events": [
-      { "time": "Noon-1 p.m.", "title": "¡Vamos a Hablar! (Shilling Hall, 421 Language Lab)" },
-      { "time": "6-8 p.m.", "title": "Millikin Welcomes Dr. A.D. Carson '04 for 2026 Moore Lecture (UC Banquet Rooms, Third Floor)" }
+      { "time": "8:30 a.m.-12:30 p.m.", "title": "Careers in Sports Professions Day" },
+      { "time": "2-4 p.m.", "title": "Study S'mores: Pre-Finals Week OCLP Study Peak (UC OCLP)" },
+      { "time": "5-7 p.m.", "title": "Holidays Around the World (UC)" }
     ]
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-08",
     "events": [
-      { "time": "2-3 p.m.", "title": "Watercolor & Well-Being Wednesdays (UC OCLP)" },
-      { "time": "5 p.m.", "title": "Women's Basketball vs. Augustana (Griswold Physical Education Center)" },
-      { "time": "7 p.m.", "title": "Men's Basketball vs. Wheaton College (Griswold Physical Education Center)" }
+      { "time": "10 a.m.-1 p.m.", "title": "Getting Energized: Iced Coffee Bar and Energy Drinks (UC OCLP/Lobby)" },
+      { "time": "7:30-8:30 p.m.", "title": "Student Chamber Music Recital (Kaeuper Hall)" }
     ]
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-09",
     "events": [
-      { "time": "4:30-6:30 p.m.", "title": "Springfield Area Cookie Party 2026 (Niemann Harvest Market — Mezzanine, 3001 Veterans Parkway, Springfield, IL 62704)" },
-      { "time": "5-7 p.m.", "title": "School of Art & Creative Media Faculty Biennial (Perkinson Gallery & Lower Gallery, Kirkland Fine Arts Center)" }
-    ]
-  },
-  { "date": "2026-12-04", "events": [{ "time": "10 a.m.-1 p.m.", "title": "The Millikin Amazing Race Weekly Drawing" }] },
-  {
-    "date": "2026-12-05",
-    "events": [
-      { "time": "2-4 p.m.", "title": "Vespers (Kirkland Fine Arts Center)" },
-      { "time": "3 p.m.", "title": "Men's Wrestling vs. Elmhurst University (Wrestling Facility)" },
-      { "time": "7:30-9:30 p.m.", "title": "Vespers (Kirkland Fine Arts Center)" }
+      { "time": "11 a.m.-1 p.m.", "title": "WPA Stress Reduction Tabling & Comfort Dogs (UC Lobby)" },
+      { "time": "Noon-2 p.m.", "title": "Growing Strong Sexual Assault Center Open Office Hours (Wellness Suite, Shilling 210)" },
+      { "time": "Noon-4 p.m.", "title": "Social Action Club's 2nd Annual Winter Thrift (UC OCLP)" },
+      { "time": "2-4 p.m.", "title": "93rd Annual Millikin Cookie Party (UC Banquet Rooms)" },
+      { "time": "3-5 p.m.", "title": "Oakwood Business District Cookie Party 2026 (Oakland Ave., W. Wood St., & W. Main St.)" },
+      { "time": "7 p.m.", "title": "Men's Basketball vs. Elmhurst University (Griswold Center)" },
+      { "time": "6-7:30 p.m.", "title": "St. Louis Area Cookie Party 2026 (Parkway United Church of Christ, 2841 N. Ballas Road, St. Louis, MO 63131)" }
     ]
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-10",
     "events": [
-      { "time": "2-4 p.m.", "title": "Vespers (Kirkland Fine Arts Center)" },
-      { "time": "5:15-5:45 p.m.", "title": "Chicago-Area Cookie Party 2026 (Lincoln Park Zoo Lights, 2400 N. Cannon Drive, Chicago, IL 60614)" }
+      { "time": "8 a.m.-4 p.m.", "title": "Wellness Walk: Pre-Finals Week OCLP Study Peak (UC OCLP)" },
+      { "time": "7:30-9:30 p.m.", "title": "Solstice: A Concert of Dance (Virginia Rogers Theatre)" }
     ]
-  }
+  },
+  {
+    "date": "2026-12-11",
+    "events": [
+      { "time": "8 a.m.-4 p.m.", "title": "Pop-Up Positivity: Pre-Finals Week OCLP Study Peak (UC OCLP)" },
+      { "time": "10 a.m.-1 p.m.", "title": "The Millikin Amazing Race Weekly Drawing" },
+      { "time": "7:30-9:30 p.m.", "title": "Solstice: A Concert of Dance (Virginia Rogers Theatre)" }
+    ]
+  },
+  { "date": "2026-12-12", "events": [{ "time": "2-4 p.m.", "title": "Solstice: A Concert of Dance (Virginia Rogers Theatre)" }] }
 ]
