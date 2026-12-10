@@ -583,18 +583,22 @@ a:focus .ss--mso {
 
 .mu--subtext-card-bottom.mu--subtext-30.sdk--card-has-footer {
   height: calc(30% - var(--footer-height));
+  bottom: 30px;
 }
 
 .mu--subtext-card-bottom.mu--subtext-50.sdk--card-has-footer {
   height: calc(50% - var(--footer-height));
+  bottom: 30px;
 }
 
 .mu--subtext-card-bottom.mu--subtext-60.sdk--card-has-footer {
   height: calc(60% - var(--footer-height));
+  bottom: 30px;
 }
 
 .mu--subtext-card-bottom.mu--subtext-70.sdk--card-has-footer {
   height: calc(70% - var(--footer-height));
+  bottom: 30px;
 }
 
 .mu--subtext-card-bottom h3 {
