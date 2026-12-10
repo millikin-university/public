@@ -41,6 +41,9 @@
   --transition-speed: 0.25s;
   --circle-radius: 50%;
   --rectangle-radius: 4px;
+  --footer-height: 30px;
+  --corner-size: 30px;
+  --corner-hover-size: 42px;
 }
 
 /* 
@@ -406,7 +409,7 @@ a:focus .ss--mso {
 }
 
 .mu--card.sdk--card-has-footer {
-  height: calc(100% - 30px);
+  height: calc(100% - var(--footer-height));
 }
 
 .mu--card-overlay {
@@ -579,19 +582,19 @@ a:focus .ss--mso {
 }
 
 .mu--subtext-card-bottom.mu--subtext-30.sdk--card-has-footer {
-  height: calc(30% - 30px);
+  height: calc(30% - var(--footer-height));
 }
 
 .mu--subtext-card-bottom.mu--subtext-50.sdk--card-has-footer {
-  height: calc(50% - 30px);
+  height: calc(50% - var(--footer-height));
 }
 
 .mu--subtext-card-bottom.mu--subtext-60.sdk--card-has-footer {
-  height: calc(60% - 30px);
+  height: calc(60% - var(--footer-height));
 }
 
 .mu--subtext-card-bottom.mu--subtext-70.sdk--card-has-footer {
-  height: calc(70% - 30px);
+  height: calc(70% - var(--footer-height));
 }
 
 .mu--subtext-card-bottom h3 {
@@ -747,8 +750,8 @@ a:focus .ss--mso {
   position: absolute;
   bottom: 0;
   right: 0;
-  height: 30px;
-  width: 30px;
+  height: var(--corner-size);
+  width: var(--corner-size);
   transition: var(--transition-speed);
   background-color: var(--mu-blue-medium);
   border-top-left-radius: calc(var(--circle-radius) * 2);
@@ -770,8 +773,8 @@ a:focus .ss--mso {
 
 .mu--info-corner:hover,
 .mu--info-corner:focus {
-  width: 42px;
-  height: 42px;
+  width: var(--corner-hover-size);
+  height: var(--corner-hover-size);
   background-color: var(--mu-blue-medium-dark);
 }
 
@@ -1577,7 +1580,7 @@ a.mu--link-button.sdk--link-button-disabled .mu--link-label {
 }
 
 .mu--card-shade.sdk--slide-content.sdk--slide-has-legend {
-  height: calc(100% - 30px); /* Match the height for .sdk--slide-legend this allows slides to handle overflow-y properly */
+  height: calc(100% - var(--footer-height)); /* Match the height for .sdk--slide-legend this allows slides to handle overflow-y properly */
 }
 
 .mu--card-shade.sdk--slide-content .sdk--slide-content-header {
@@ -1654,7 +1657,7 @@ a.mu--link-button.sdk--link-button-disabled .mu--link-label {
   position: absolute;
   width: 100%;
   text-align: center;
-  height: 30px;
+  height: var(--footer-height);
 }
 
 .sdk--slide-legend-blue {
@@ -1689,7 +1692,7 @@ a.mu--link-button.sdk--link-button-disabled .mu--link-label {
 
 .sdk--progress-bar-container {
   width: 100%;
-  height: 30px;
+  height: var(--footer-height);
   overflow: hidden;
   z-index: 59;
   opacity: 0.5;
@@ -1738,7 +1741,7 @@ a.mu--link-button.sdk--link-button-disabled .mu--link-label {
 
 .sdk--tabbed-footer .sdk--MuiTabs button.MuiTab-root {
   min-width: 60px;
-  min-height: 30px;
+  min-height: var(--footer-height);
   padding: 0px 12px;
 }
 
@@ -1954,8 +1957,8 @@ table.sdk--data-table-shrink {
   position: absolute;
   bottom: 0;
   left: 0;
-  height: 30px;
-  width: 30px;
+  height: var(--corner-size);
+  width: var(--corner-size);
   transition: var(--transition-speed);
   background-color: var(--mu-blue-medium);
   border: none;
@@ -1967,8 +1970,8 @@ table.sdk--data-table-shrink {
 
 .sdk--hide-content:hover,
 .sdk--hide-content:focus {
-  width: 42px;
-  height: 42px;
+  width: var(--corner-hover-size);
+  height: var(--corner-hover-size);
   background-color: var(--mu-blue-medium-dark);
 }
 
