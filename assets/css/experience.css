@@ -408,10 +408,6 @@ a:focus .ss--mso {
   cursor: auto; /* SDK routes cause it to default to a pointer for the whole card, we don't want that */
 }
 
-.mu--card.sdk--card-has-footer {
-  height: calc(100% - var(--footer-height));
-}
-
 .mu--card-overlay {
   height: 100%;
   width: 100%;
@@ -1044,6 +1040,10 @@ button.sdk--link-modal .material-symbols-outlined {
   background-color: rgba(0, 0, 0, 0.6);
   overflow-y: auto;
   z-index: 50;
+}
+
+.mu--card-shade.sdk--card-has-footer {
+  height: calc(100% - var(--footer-height));
 }
 
 .mu--card-shade-darker {
