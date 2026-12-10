@@ -405,6 +405,10 @@ a:focus .ss--mso {
   cursor: auto; /* SDK routes cause it to default to a pointer for the whole card, we don't want that */
 }
 
+.mu--card.sdk--card-has-footer {
+  height: calc(100% - 30px);
+}
+
 .mu--card-overlay {
   height: 100%;
   width: 100%;
@@ -572,6 +576,22 @@ a:focus .ss--mso {
 
 .mu--subtext-card-bottom.mu--subtext-70 {
   height: 70%;
+}
+
+.mu--subtext-card-bottom.mu--subtext-30.sdk--card-has-footer {
+  height: calc(30% - 30px);
+}
+
+.mu--subtext-card-bottom.mu--subtext-50.sdk--card-has-footer {
+  height: calc(50% - 30px);
+}
+
+.mu--subtext-card-bottom.mu--subtext-60.sdk--card-has-footer {
+  height: calc(60% - 30px);
+}
+
+.mu--subtext-card-bottom.mu--subtext-70.sdk--card-has-footer {
+  height: calc(70% - 30px);
 }
 
 .mu--subtext-card-bottom h3 {
